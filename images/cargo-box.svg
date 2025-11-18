@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="200" fill="#F5F5DC"/>
+  
+  <!-- Package/Box -->
+  <rect x="40" y="50" width="120" height="100" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  
+  <!-- Box sides for 3D effect -->
+  <polygon points="160,50 180,65 180,165 160,150" fill="#654321"/>
+  <polygon points="40,50 160,50 180,65 60,65" fill="#A0522D"/>
+  
+  <!-- "FRAGILE" label -->
+  <text x="100" y="90" font-size="18" font-weight="bold" fill="#FF0000" text-anchor="middle">FRAGILE</text>
+  
+  <!-- Warning arrows -->
+  <path d="M 80 110 L 90 120 L 85 125" stroke="#FF0000" stroke-width="2" fill="none"/>
+  <path d="M 110 110 L 120 120 L 115 125" stroke="#FF0000" stroke-width="2" fill="none"/>
+  
+  <!-- Packing tape -->
+  <rect x="35" y="75" width="130" height="8" fill="#FFD700" opacity="0.7"/>
+  <rect x="35" y="110" width="130" height="8" fill="#FFD700" opacity="0.7"/>
+  
+  <!-- Destination label -->
+  <rect x="50" y="140" width="100" height="20" fill="#FFF" stroke="#333" stroke-width="1"/>
+  <text x="100" y="154" font-size="10" text-anchor="middle" fill="#333">FROM/TO</text>
+</svg>

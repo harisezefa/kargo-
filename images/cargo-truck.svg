@@ -1,0 +1,41 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Road background -->
+  <rect width="200" height="200" fill="#C0C0C0"/>
+  
+  <!-- Road lines -->
+  <line x1="0" y1="120" x2="200" y2="120" stroke="#FFF" stroke-width="3" stroke-dasharray="10,10"/>
+  
+  <!-- Road shoulder -->
+  <rect width="200" height="15" y="140" fill="#8B7355"/>
+  
+  <!-- Truck cabin -->
+  <rect x="20" y="90" width="40" height="30" fill="#FF6F00"/>
+  
+  <!-- Truck cabin windows -->
+  <rect x="28" y="95" width="12" height="12" fill="#87CEEB"/>
+  <rect x="44" y="95" width="12" height="12" fill="#87CEEB"/>
+  
+  <!-- Truck body (container) -->
+  <rect x="55" y="85" width="110" height="40" fill="#8B4513"/>
+  
+  <!-- Container doors -->
+  <rect x="60" y="90" width="50" height="30" fill="#A0522D" stroke="#333" stroke-width="1"/>
+  <rect x="115" y="90" width="45" height="30" fill="#A0522D" stroke="#333" stroke-width="1"/>
+  
+  <!-- Front wheels -->
+  <circle cx="38" cy="128" r="8" fill="#333"/>
+  <circle cx="48" cy="128" r="8" fill="#333"/>
+  
+  <!-- Rear wheels (double) -->
+  <circle cx="135" cy="128" r="8" fill="#333"/>
+  <circle cx="145" cy="128" r="8" fill="#333"/>
+  <circle cx="155" cy="128" r="8" fill="#333"/>
+  <circle cx="165" cy="128" r="8" fill="#333"/>
+  
+  <!-- Headlights -->
+  <circle cx="25" cy="105" r="3" fill="#FFD700"/>
+  <circle cx="35" cy="105" r="3" fill="#FFD700"/>
+  
+  <!-- Cargo label on container -->
+  <text x="100" y="112" font-size="16" font-weight="bold" fill="#FFD700" text-anchor="middle">CARGO</text>
+</svg>

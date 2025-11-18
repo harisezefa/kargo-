@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kargo Şirketi - İletişim</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+                        <div class="logo">
+                                <a href="index.html">
+                                    <svg class="logo-icon" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M8 18 L32 6 L56 18 L56 44 L8 44 Z" fill="#FFD166" stroke="#E56C23" stroke-width="2"/>
+                                        <rect x="26" y="26" width="12" height="12" fill="#E56C23"/>
+                                        <path d="M8 18 L32 30 L56 18" fill="#FFDB9A"/>
+                                    </svg>
+                                    <span class="logo-text">KargoŞ</span>
+                                </a>
+                        </div>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="services.html">Hizmetler</a></li>
+                <li><a href="pricing.html">Fiyatlar</a></li>
+                <li><a href="about.html">Hakkımızda</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <h1>İletişim</h1>
+            <p>Sizden haber almaktan seviniriz. Lütfen aşağıdaki formu doldurun veya sağlanan bilgileri kullanarak bizimle iletişime geçin. Sorularınız ve talepleriniz bizim için önemlidir.</p>
+            
+            <div class="contact-info">
+                <p><strong>Telefon:</strong> (123) 456-7890</p>
+                <p><strong>E-posta:</strong> contact@kargosh.com</p>
+                <p><strong>Adres:</strong> Kargo Caddesi 123, Suite 100, Şehir, Ülke 12345</p>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Ad</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mesaj</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">İleti Gönder</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 KargoŞ. Tüm hakları saklıdır.</p>
+    </footer>
+</body>
+</html>

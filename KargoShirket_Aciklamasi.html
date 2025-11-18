@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KargoŞirketi - Geliştirme Açıklaması</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;color:#222;margin:40px;line-height:1.5}
+    h1,h2{color:#005a9c}
+    h1{font-size:24px;margin-bottom:8px}
+    h2{font-size:18px;margin-top:24px}
+    pre{white-space:pre-wrap}
+    .container{max-width:900px;margin:auto}
+    .meta{color:#555;font-size:14px}
+    @media print{
+      body{margin:20mm}
+      nav, .no-print{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>KARGOŞİRKETİ - GELİŞTİRME AÇIKLAMASI</h1>
+      <p class="meta">Bu belge sitenin nasıl oluşturulduğunu, kullanılan araçları ve çalışma mantığını açıklar.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1) Proje Özeti</h2>
+        <p>Bu proje statik bir kurumsal web sitesidir. Temel amaç, şirketi tanıtmak, hizmetleri listelemek ve ziyaretçilerin iletişim kurmasını sağlamaktır. Uygulama tamamen HTML ve CSS ile geliştirilmiştir; sunucu tarafı işlem bulunmamaktadır.</p>
+      </section>
+
+      <section>
+        <h2>2) Geliştirme Aşamaları</h2>
+        <ul>
+          <li><strong>Hazırlık:</strong> Gereksinimler belirlendi, sayfa listesi çıkarıldı (index, about, services, contact).</li>
+          <li><strong>Geliştirme Ortamı:</strong> Kod editörü (ör. VS Code) ve tarayıcı önizlemesi kullanıldı.</li>
+          <li><strong>Uygulama:</strong> Her sayfa için ayrı HTML dosyası ve ortak stil dosyası (`styles.css`) oluşturuldu. Responsive düzen için medya sorguları eklendi.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3) Dosya Yapısı ve Rolleri</h2>
+        <pre>
+- index.html   : Ana sayfa (hero, özet hizmetler)
+- about.html   : Şirket bilgileri, misyon, vizyon
+- services.html: Hizmet açıklamaları
+- contact.html : İletişim bilgileri ve form
+- styles.css   : Ortak stil ve responsive kurallar
+        </pre>
+      </section>
+
+      <section>
+        <h2>4) Sayfalar Arası Etkileşim</h2>
+        <p>Üstteki navigasyon menüsü aracılığıyla kullanıcı sayfalar arasında dolaşır. HTML linkleri tarayıcı tarafından yeni dosyalar olarak yüklenir; bu davranış tek sayfa uygulaması (SPA) değildir.</p>
+      </section>
+
+      <section>
+        <h2>5) İletişim Formu (Nasıl Çalışır)</h2>
+        <p>Form şu an ön yüzde yer alır; arka plan işlem olmadığı için veriler otomatik olarak kaydedilmez. İki yaygın çözüm önerisi:</p>
+        <ol>
+          <li>Basit: <code>mailto:</code> kullanılarak gelen kutusunu açmak.</li>
+          <li>Gelişmiş: Küçük bir backend (PHP/Node.js veya form-servisi) ile verileri işlemek.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>6) Tasarım ve Teknik Seçimler</h2>
+        <ul>
+          <li>Semantik HTML (header, main, section, footer) kullanıldı.</li>
+          <li>Grid ve flexbox ile düzen sağlandı; responsive için medya sorguları eklendi.</li>
+          <li>Performans için gereksiz kaynaklardan kaçınıldı; statik dosyalar tercih edildi.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7) Test ve Doğrulama</h2>
+        <p>Tarayıcı önizlemesi ile uyumluluk kontrolü yapıldı; mobil görünüm geliştirici araçlarında test edildi. Gerekirse ek cihazlarda manuel test önerilir.</p>
+      </section>
+
+      <section>
+        <h2>8) Dağıtım (Deploy) Önerileri</h2>
+        <p>Statik site olduğu için dağıtım hızlıdır. Önerilen servisler: GitHub Pages, Netlify, Vercel. Adımlar: Git deposu oluştur, dosyaları push et, platformda repo bağla ve deploy başlat.</p>
+      </section>
+
+      <section>
+        <h2>9) Güvenlik ve Performans Notları</h2>
+        <p>Form verileri sunucuya gönderilecekse HTTPS zorunludur. Statik içerik CDN ile hızlandırılabilir.</p>
+      </section>
+
+      <section>
+        <h2>10) Gelecek İyileştirmeleri</h2>
+        <ul>
+          <li>Form işleme için backend eklemek.</li>
+          <li>Analitik ve izleme entegrasyonu eklemek.</li>
+          <li>Çoklu dil yönetimi için i18n altyapısı planlamak.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>11) PDF Oluşturma</h2>
+        <p>Dosyanın yazdırılabilir HTML sürümü bu klasörde mevcuttur. Tarayıcıda açıp <em>Yazdır → PDF olarak kaydet</em> seçeneğiyle PDF elde edebilirsiniz. Eğer otomatik PDF oluşturmak isterseniz ve sisteminizde Microsoft Edge varsa şu PowerShell komutu kullanılabilir:</p>
+        <pre>"msedge" --headless --disable-gpu --print-to-pdf="C:\Users\boxhu\OneDrive\Desktop\site\KargoShirket_Aciklamasi.pdf" "file:///C:/Users/boxhu/OneDrive/Desktop/site/KargoShirket_Aciklamasi.html"</pre>
+      </section>
+
+    </main>
+
+    <footer class="no-print">
+      <p style="color:#666;font-size:13px;margin-top:24px">Belge: KargoŞ - Geliştirme Açıklaması</p>
+    </footer>
+  </div>
+</body>
+</html>
